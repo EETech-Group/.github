@@ -4,7 +4,7 @@ This policy applies to all EETech repositories, products and websites.
 
 ## Report a vulnerability
 
-Send an email to **info@eetech.com** with the subject line `Security report`.
+Send an email to **security@eetech.com**.
 
 Do not open a public issue, pull request or discussion for a security problem.
 
